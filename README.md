@@ -1,8 +1,12 @@
 # 💫 About Me:
 🔭 I enjoy building personal projects that combine fun with learning — from experimenting with lightweight web frameworks in Python to setting up my own homeserver with Raspberry Pis, Ansible, Docker, and Home Assistant.
+
 🌱 Always curious about new tools and approaches, especially in automation, DevSecOps, and secure development practices.
+
 👯 Open to collaborating on creative projects around self-hosting, security, and developer tooling.
+
 💬 Ask me about Python, Docker, DevSecOps, or the joys (and pains 😅) of self-hosted setups.
+
 ⚡ Fun fact: Most of my side projects start as “just for fun” ideas and end up becoming long-term experiments.
 
 ## 🌐 Socials:
